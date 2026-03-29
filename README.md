@@ -38,3 +38,9 @@ src/
 * Only required interactions implemented
 
 ## Screenshots
+
+<img width="1915" height="1015" alt="image" src="https://github.com/user-attachments/assets/09d63425-b646-44de-a933-6de68b5946c7" />
+<img width="1918" height="1020" alt="image" src="https://github.com/user-attachments/assets/5643023e-9260-4727-b362-632984def86d" />
+
+
+
